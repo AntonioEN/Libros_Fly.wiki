@@ -3,8 +3,11 @@ Bienvenido a la wiki de Libros_Fly
 ÍNDICE
 
 1. PRESENTACIÓN DEL PROYECTO	
+
  1.1 Explicación resumida	
+
  1.2 Estudio de mercado	
+
  1.3 Valor del producto	
 2. PLANIFIACIÓN Y ORGANIZACIÓN DE TAREAS	
  2.1 Planificación y organización de tareas	
