@@ -13,9 +13,9 @@ Bienvenido a la wiki de Libros_Fly
  2.5 Gestión de riesgos	<br/>
 3. ANÁLISIS DE LA SOLUCIÓN	<br/>
  3.1 Análisis de la solución	<br/>
-  3.1.1 Requisitos funcionales	<br/>
-  3.1.2 Requisitos No Funcionales	<br/>
-  3.1.3 Requisitos de Información	<br/>
+   3.1.1 Requisitos funcionales	<br/>
+   3.1.2 Requisitos No Funcionales	<br/>
+   3.1.3 Requisitos de Información	<br/>
  3.2 Análisis de escenarios<br/>
 4. DISEÑO DE LA SOLUCIÓN	<br/>
  4.1 Diseño de la interfaz de usuario y prototipos<br/>	
